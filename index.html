@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Footer in Web</title>
+    <style>
+        .footer {
+            background-color: rgb(0, 0, 0) ;
+            color:rgb(11, 219, 246);
+            font-family: fantasy;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 30px 20px;
+        }
+
+        .footer-section {
+            width: 220px;
+            margin: 10px;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 10px;
+            color: rgb(011, 219, 246)
+        }
+
+        .footer-section p,
+        .footer-section li {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-section ::before {
+            content: "⛔";
+        }
+
+        .footer-bottom {
+            text-align: center;
+            background-color: rgb(14, 1, 15);
+            color: rgb(011, 219, 246);
+            padding: 12px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>
+                    Canadian Restaraunt
+                </h3>
+                <p>Delicious Sizzling hot burritos,sandwich, and burgers</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick links</h4>
+                <ul>
+                    <li>Admissions</li>
+                    <li>Academics</li>
+                    <li>Gallery</li>
+                    <li>Announcements</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h2>Contact us</h2>
+                <p>📞 Phone:1234567890</p>
+                <p>✉️ Email: Canadarest.ca</p>
+                <p>🕛 Mon-Fri: 9:00 am to 4:00 pm</p>
+            </div>
+            <div class="footer-section">
+                <h4>Adress</h4>
+                <p>restaraunt</p>
+                <p>Canada</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy: 2026 ABC Canadian Restaraunt | All Rights Reserved</p>
+        </div>
+    </footer>
+</body>
+
+</html>
